@@ -1,0 +1,7 @@
+{
+  "type": "LinearRegression",
+  "trained_at": "2026-05-17T14:53:54.380660",
+  "sequence_length": 10,
+  "training_samples": 3992,
+  "features": 10
+}
